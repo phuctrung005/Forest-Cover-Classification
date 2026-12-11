@@ -1,0 +1,3 @@
+Technology,Avg_Time_s,Avg_Peak_Memory_Increase_MiB
+Scikit-learn,4.088286799999575,82.80078125
+Spark MLlib,11.174397533332618,111.36328125
