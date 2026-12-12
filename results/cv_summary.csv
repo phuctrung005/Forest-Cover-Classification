@@ -1,2 +1,2 @@
 numTrees,maxDepth,maxBins,impurity,numFeatures,numClasses,totalNumNodes,numFolds,numCombinations,bestMacroF1,cvTimeSeconds
-50,15,32,gini,54,7,146802,3,4,0.6577354489725605,496.39474987983704
+50,15,32,gini,54,7,146802,3,4,0.6577354489725605,382.53136110305786
